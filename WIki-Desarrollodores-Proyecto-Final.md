@@ -2,6 +2,10 @@
 
 Gracias por tomarse el tiempo de leer, este wiki. Aquí encontrarán información muy relevante del uso de las herramientas como Git, PlantUML, entre otras. Es muy importante sus sugerencias para enriquecer este espacio.
 
+### Directrices del Proyecto:
+
+Link: https://drive.google.com/file/d/18f9PhAJUi1ko7tLS0r30dCUU083vH04J/view
+
 ### Diagramas UML:
 
 Si pueden lean todo este paper, de lo contrario, por favor dirigirse a la pagina 52, que es la parte donde se detalla el uso para Clases.
