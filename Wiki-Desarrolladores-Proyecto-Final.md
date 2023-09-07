@@ -13,7 +13,8 @@ Si pueden lean todo este paper, de lo contrario, por favor dirigirse a la pagina
 Link: https://plantuml.com/es/guide
 
 ### Git y Git Hub:
-
+Introducción a Git:
+Link: https://drive.google.com/file/d/1jwImnppL-fzGaw7M6kb_3-RBw63CPBPN/view?usp=sharing
 Recomendado este manual para el uso de Git, en nuestro proyecto:
 Link: https://docs.google.com/document/d/1SCGmGz6WzYBysi9c9XWC_iVEx0J1imlTgKUZbmyvhwg/edit
 
