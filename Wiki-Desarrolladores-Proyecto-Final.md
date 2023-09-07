@@ -16,7 +16,7 @@ Link: https://plantuml.com/es/guide
 Introducción a Git:<br>
 Link: https://drive.google.com/file/d/1jwImnppL-fzGaw7M6kb_3-RBw63CPBPN/view?usp=sharing
 <br>
-Git - Ramas <br>
+Git - Ramas: <br>
 Link: https://drive.google.com/file/d/1mkt6jE7CKBHkM_KsX4wTT-It7NzJerIf/view?usp=sharing
 <br>
 Recomendado este manual para el uso de Git, en nuestro proyecto:<br>
